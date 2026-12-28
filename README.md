@@ -58,6 +58,7 @@ ANDROID_SDK=/path/to/sdk KEYSTORE=/path/to/your.keystore ./build.sh 1.9.7
 
 ## Credits
 
+- Made by JustJameGames, built with AI assistance from [Claude](https://claude.ai) by Anthropic.
 - Shaders by the [libretro slang-shaders](https://github.com/libretro/slang-shaders) authors, including
   crt-royale, crt-guest-advanced, crt-lottes, the Mega Bezel Reflection Shader, koko-aio and zfast-crt.
   Retro Lens downloads them from libretro; it doesn't bundle them.

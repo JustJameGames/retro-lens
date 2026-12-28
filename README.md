@@ -68,6 +68,15 @@ ANDROID_SDK=/path/to/sdk KEYSTORE=/path/to/your.keystore ./build.sh 1.9.7
 
 Retro Lens is an independent project, not affiliated with or endorsed by libretro or any game publisher.
 
+## Licence
+
+Retro Lens's code is released under the [GNU General Public License v3.0](LICENSE).
+Copyright (C) 2026 JustJameGames.
+
+The licence covers the Retro Lens code and logo only. The game footage in the preview clips and
+screenshots belongs to the games' owners, and the libretro shaders Retro Lens downloads keep their
+own licences.
+
 ## Support
 
 If Retro Lens brought back the picture you remember, you can

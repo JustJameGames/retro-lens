@@ -26,7 +26,7 @@ d.ellipse((cx-95,cy-105,cx-55,cy-65),fill=(255,255,255))
 # scanlines on screen glass edge
 for y in range(340,725,16): d.line((250,y,290,y),fill=(38,42,54),width=4); d.line((734,y,774,y),fill=(38,42,54),width=4)
 im.save("logo/retro-lens-1024.png")
-base="E:/ES-DE Windows/Tools/DuoStyle-app/res/"
+base="res/"  # run from the repo root
 import os
 for name,px in [("mdpi",48),("hdpi",72),("xhdpi",96),("xxhdpi",144),("xxxhdpi",192)]:
     os.makedirs(base+"mipmap-"+name,exist_ok=True)
